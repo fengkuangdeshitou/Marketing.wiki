@@ -8,7 +8,7 @@ GET
 ```
 #### 请求URL
 ```
-yinxiao-server/app/common/getAppVersion?plat=ios
+app/common/getAppVersion?plat=ios
 ```
 #### 返回正确JSON示例
 ```
